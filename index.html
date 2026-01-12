@@ -1,0 +1,51 @@
+---
+layout: default
+title: Rustam Mamedov 
+---
+
+<div class="hero">
+  <h1 class="hero-name">
+    RUSTAM MAMEDOV
+  </h1>
+  <p>
+    Hey! <br> I’m a software engineer based in Vancouver, B.C., with a background in Computer Science from the University of Western Ontario. 
+    I've previously worked at
+    <a href="https://www.td.com/" target="_blank">TD Bank</a> and
+    <a href="https://altair.com/" target="_blank">Altair</a>,
+    and I'm currently working as an SDE at
+    <a href="https://www.amazon.com/" target="_blank">Amazon</a>.
+    I enjoy learning about distributed systems, low-level programming, and developer tooling.
+  </p>
+  <span class="social-icons">
+    <a href="https://www.linkedin.com/in/mamedovrustam" target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+    <a href="https://github.com/medovr" target="_blank" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="/assets/images/Rustam_Mamedov.pdf" target="_blank" aria-label="Resume">
+        <i class="fa-regular fa-file-lines"></i>
+    </a>
+    </span>
+
+
+  <ul class="post-list">
+    {% for post in site.posts %}
+        <li>
+        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        </li>
+    {% endfor %}
+   </ul>
+
+   <a
+    href="https://www.youtube.com/watch?v=NyLUU3O4zW8"
+    target="_blank"
+    class="image-link"
+    >
+    <img src="/assets/images/lemons.webp" alt="lemons.webp" />
+    </a>
+</div>
+
+
